@@ -8,8 +8,8 @@ Graphic: Simplicity
 
 ## Roller
 
-Skapande av 3D art asset - Alexander Hjelm
-Utveckla i Unity - Bestäms på plats
+* Skapande av 3D art asset - Alexander Hjelm
+* Utveckla i Unity - Bestäms på plats
 
 ## Spelregler
 
