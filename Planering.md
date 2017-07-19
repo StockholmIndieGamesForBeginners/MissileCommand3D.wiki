@@ -11,9 +11,17 @@ Graphic: Simplicity
 Skapande av 3D art asset - Alexander Hjelm
 Utveckla i Unity - Bestäms på plats
 
-## Gameplay functions
+## Spelregler
+
+I början skapas städer skapas på slump, runt spelaren. Spelaren ska skydda städerna mot inkommande missiler. Fientliga missiler skapas på slump efterhand, och riktas mot en viss stad, givet att staden lever. Spelaren skjuter egna missiler som kontrolleras genom sikte med handkontroll, samt ett knapptryck för att skjuta och ett knapptryck för att detonera. Då en missil detonerar så förstörs alla fientliga missiler inom en explosionsradie.
+
+Spelaren får poäng för varje fientlig missil som förstörs.
 
 
+
+### Menyer
+
+Huvudmeny och highscoremeny
 
 ## List of needed assets
 
