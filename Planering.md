@@ -31,7 +31,7 @@ Huvudmeny och highscoremeny
 
 ### 3D
 
-* Bunker
+* Bunker (med indikator för antal missiler kvar)
 * Stad
 * Missil
 * Pistol (Missilspawner)
