@@ -1,3 +1,11 @@
-# Gameplay functions
+## Roles and responsibilities
 
-# List of needed assets
+3D art asset creation - Alexander Hjelm
+Utveckla i Unity - Bestäms på plats
+
+## Gameplay functions
+
+
+
+## List of needed assets
+
