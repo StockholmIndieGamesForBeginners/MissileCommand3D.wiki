@@ -8,6 +8,8 @@ Graphic: Simplicity
 
 ## Roller
 
+* Prototypande av spelvärld - Hua Dong
+* Spawn av missiler och trajectory - Fredrik Sjöborg
 * Skapande av 3D art asset - Alexander Hjelm
 * Utveckla i Unity - Bestäms på plats
 
