@@ -17,11 +17,22 @@ I början skapas städer skapas på slump, runt spelaren. Spelaren ska skydda st
 
 Spelaren får poäng för varje fientlig missil som förstörs.
 
+Svårighetsgrad ökas genom att antalet missiler ökar kontinuerligt
 
+Bonuspoäng ges om flera missiler sprängs av samma 
 
-### Menyer
+## Menyer
 
 Huvudmeny och highscoremeny
 
-## List of needed assets
+## Assets
 
+* Lasersikte
+
+### 3D
+
+* Bunker
+* Stad
+* Missil
+* Pistol (Missilspawner)
+* Detonator
